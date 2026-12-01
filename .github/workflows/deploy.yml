@@ -24,7 +24,8 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest'
+          # Pinned: Hugo 0.171.0 needs Dart Sass, which this workflow does not install.
+          hugo-version: '0.155.1'
           extended: true
 
       - name: Setup Node
